@@ -1,0 +1,67 @@
+.banner {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: 380px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(8, 36, 75, 0.16);
+  padding: 1rem;
+  z-index: 30;
+  animation: slideInUp 280ms ease;
+}
+
+.title {
+  margin: 0 0 0.4rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.banner p {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.actions {
+  margin-top: 0.75rem;
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+
+.actions button {
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.45rem 0.78rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.actions button:hover {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 8%, white 92%);
+}
+
+.primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-700));
+  border-color: var(--primary);
+  color: white;
+}
+
+.primary:hover {
+  background: linear-gradient(135deg, var(--primary-700), #0a3a8f);
+}
+
+@media (max-width: 600px) {
+  .banner {
+    left: 0.75rem;
+    right: 0.75rem;
+    max-width: unset;
+  }
+}

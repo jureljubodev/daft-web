@@ -1,0 +1,69 @@
+.card {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 14px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(8, 36, 75, 0.06);
+  transition: all 200ms ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card:hover {
+  box-shadow: 0 6px 16px rgba(47, 125, 245, 0.12);
+  border-color: color-mix(in srgb, var(--primary) 40%, var(--line) 60%);
+}
+
+.label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.valueRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.value {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 1.05rem;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.copyBtn {
+  flex-shrink: 0;
+  background: color-mix(in srgb, var(--primary) 12%, white 88%);
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, white 70%);
+  color: var(--primary);
+  border-radius: 8px;
+  padding: 0.35rem 0.5rem;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 150ms ease;
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copyBtn:hover {
+  background: color-mix(in srgb, var(--primary) 18%, white 82%);
+  border-color: var(--primary);
+}
+
+.copyBtn:active {
+  transform: scale(0.95);
+}
