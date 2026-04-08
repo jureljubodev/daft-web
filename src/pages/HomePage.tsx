@@ -1,4 +1,4 @@
-import logo from '../assets/vite.svg'
+import heroScene from '../assets/achero.webp'
 import type { SiteCopy } from '../types'
 import ContactForm from '../components/ContactForm'
 import ContactInfoCard from '../components/ContactInfoCard'
@@ -8,23 +8,23 @@ function HomePage({ copy }: { copy: SiteCopy }) {
   return (
     <main>
       <section className={styles.hero} id="home">
-        <div className={styles.heroText}>
-          <p className={styles.badge}>{copy.hero.badge}</p>
-          <h1>{copy.hero.slogan}</h1>
-          <p>{copy.hero.subtitle}</p>
-          <div className={styles.heroActions}>
-            <a href="#contact" className={styles.primaryAction}>
-              {copy.hero.ctaPrimary}
-            </a>
-            <a href="#services" className={styles.secondaryAction}>
-              {copy.hero.ctaSecondary}
-            </a>
-          </div>
+        <div className={styles.heroMedia}>
+          <img src={heroScene} alt="Air conditioning service" className={styles.heroImage} />
+          <div className={styles.heroShade} aria-hidden="true" />
         </div>
-        <div className={styles.heroVisual}>
-          <img src={logo} alt="DAFT brand mark" width={96} height={96} />
-          <h2>{copy.hero.title}</h2>
-          <p>{copy.hero.tagline}</p>
+
+        <div className={styles.heroContent}>
+          <div className={styles.heroText}>
+            <h1>{copy.hero.slogan}</h1>
+            <div className={styles.heroActions}>
+              <a href="#contact" className={styles.primaryAction}>
+                {copy.hero.ctaPrimary}
+              </a>
+              <a href="#services" className={styles.secondaryAction}>
+                {copy.hero.ctaSecondary}
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -50,15 +50,15 @@ function HomePage({ copy }: { copy: SiteCopy }) {
           <div className={styles.contactInfo}>
             <ContactInfoCard
               label={copy.contact.phoneLabel}
-              value="+385 01 234 567"
+              value="+387 63 323 321"
             />
             <ContactInfoCard
               label={copy.contact.emailLabel}
-              value="hello@daft-ac.com"
+              value="hello@dapt-ac.com"
             />
             <ContactInfoCard
               label={copy.contact.addressLabel}
-              value="Zagreb & Surroundings"
+              value="Vidovo Polje 23, Stolac 88360"
               copyable={false}
             />
           </div>

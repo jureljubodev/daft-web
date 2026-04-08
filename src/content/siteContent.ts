@@ -1,6 +1,6 @@
 import type { Locale, SiteCopy } from '../types'
 
-export const defaultLocale: Locale = 'en'
+export const defaultLocale: Locale = 'hr'
 
 export const localeLabels: Record<Locale, string> = {
   en: 'English',
@@ -20,11 +20,11 @@ export const siteContent: Record<Locale, SiteCopy> = {
     },
     hero: {
       badge: 'Trusted AC care for homes and businesses',
-      title: 'DAFT AC Service',
+      title: 'DAPT AC Service',
       tagline: 'AC • Ventilation • Maintenance',
       slogan: 'Cool Air. Clear Comfort.',
       subtitle:
-        'From emergency cooling fixes to planned maintenance, DAFT keeps your air clean, systems efficient, and spaces comfortable all year.',
+        'From emergency cooling fixes to planned maintenance, DAPT keeps your air clean, systems efficient, and spaces comfortable all year.',
       ctaPrimary: 'Book Service',
       ctaSecondary: 'See Services',
     },
@@ -34,19 +34,24 @@ export const siteContent: Record<Locale, SiteCopy> = {
         'Fast response, transparent recommendations, and certified workmanship for every unit we touch.',
       items: [
         {
-          icon: '⚙️',
-          title: 'Installation & Replacement',
-          text: 'Right-sized systems, clean installation, and performance checks from day one.',
-        },
-        {
           icon: '🔧',
-          title: 'Maintenance & Tune-Ups',
-          text: 'Seasonal inspections and optimization that reduce energy waste and prevent failures.',
+          title: 'AC Service',
+          text: 'Full system service including inspection, filter change, and performance verification.',
         },
         {
-          icon: '🔍',
-          title: 'Repair & Diagnostics',
-          text: 'Accurate fault detection with practical repair plans to restore cooling quickly.',
+          icon: '🫧',
+          title: 'Cleaning & Washing',
+          text: 'Deep cleaning of indoor and outdoor units to restore airflow and efficiency.',
+        },
+        {
+          icon: '✨',
+          title: 'Disinfection',
+          text: 'Antibacterial treatment that eliminates mold, bacteria, and unpleasant odors.',
+        },
+        {
+          icon: '⚙️',
+          title: 'AC Installation & Removal',
+          text: 'Professional mounting and dismounting of split and multi-split AC systems.',
         },
       ],
     },
@@ -54,9 +59,13 @@ export const siteContent: Record<Locale, SiteCopy> = {
       heading: 'Need AC Support Today?',
       intro: 'Tell us what is happening and we will schedule the right technician quickly.',
       formName: 'Full Name',
+      formNamePlaceholder: 'John Smith',
       formEmail: 'Email Address',
+      formEmailPlaceholder: 'you@example.com',
       formPhone: 'Phone Number',
+      formPhonePlaceholder: '+387 63 323 321',
       formMessage: 'Message',
+      formMessagePlaceholder: 'Tell us about your cooling needs...',
       formSubmit: 'Send Request',
       successMessage: 'Thank you! We will get back to you soon.',
       phoneLabel: 'Phone',
@@ -86,13 +95,13 @@ export const siteContent: Record<Locale, SiteCopy> = {
     policies: {
       terms: {
         title: 'Terms of Service',
-        summary: 'These terms explain how DAFT AC Service provides website and service information.',
+        summary: 'These terms explain how DAPT AC Service provides website and service information.',
         points: [
           'Service details on this website are informational and may require confirmation before booking.',
           'Final scope, scheduling, and pricing are confirmed directly with the customer before work starts.',
           'Website use must remain lawful and must not interfere with platform performance or security.',
         ],
-        fullText: 'By using this website, you agree to these terms. DAFT AC Service provides cooling and ventilation services in the Zagreb area. All estimates, quotations, and service descriptions are subject to on-site verification. Pricing and scheduling are confirmed only after direct communication with our team. We reserve the right to decline any service request that falls outside our scope of work. This website and all content are provided AS IS. DAFT AC Service is not liable for indirect or consequential damages related to website use.',
+        fullText: 'By using this website, you agree to these terms. DAPT AC Service provides cooling and ventilation services in the Zagreb area. All estimates, quotations, and service descriptions are subject to on-site verification. Pricing and scheduling are confirmed only after direct communication with our team. We reserve the right to decline any service request that falls outside our scope of work. This website and all content are provided AS IS. DAPT AC Service is not liable for indirect or consequential damages related to website use.',
       },
       privacy: {
         title: 'Privacy Policy',
@@ -127,11 +136,11 @@ export const siteContent: Record<Locale, SiteCopy> = {
     },
     hero: {
       badge: 'Zuverlaessiger AC-Service fuer Privat- und Gewerbekunden',
-      title: 'DAFT AC Service',
+      title: 'DAPT AC Service',
       tagline: 'Klimatechnik • Lueftung • Wartung',
       slogan: 'Kühle Luft. Klarer Komfort.',
       subtitle:
-        'Von schnellen Notfallreparaturen bis zu geplanter Wartung sorgt DAFT das ganze Jahr fuer saubere Luft und stabile Leistung.',
+        'Von schnellen Notfallreparaturen bis zu geplanter Wartung sorgt DAPT das ganze Jahr fuer saubere Luft und stabile Leistung.',
       ctaPrimary: 'Service buchen',
       ctaSecondary: 'Leistungen ansehen',
     },
@@ -141,19 +150,24 @@ export const siteContent: Record<Locale, SiteCopy> = {
         'Schnelle Reaktion, klare Empfehlungen und fachgerechte Ausfuehrung bei jeder Anlage.',
       items: [
         {
-          icon: '⚙️',
-          title: 'Installation und Austausch',
-          text: 'Passende Systeme, saubere Montage und Leistungspruefung von Anfang an.',
-        },
-        {
           icon: '🔧',
-          title: 'Wartung und Inspektion',
-          text: 'Saisonale Kontrollen zur Effizienzsteigerung und zur Vermeidung von Ausfaellen.',
+          title: 'Klimaservice',
+          text: 'Kompletter Service inklusive Inspektion, Filterwechsel und Leistungsprüfung.',
         },
         {
-          icon: '🔍',
-          title: 'Reparatur und Diagnose',
-          text: 'Praezise Fehleranalyse und nachvollziehbare Reparaturschritte fuer schnelle Ergebnisse.',
+          icon: '🫧',
+          title: 'Reinigung und Waschen',
+          text: 'Tiefenreinigung von Innen- und Außeneinheiten für bessere Luftqualität und Effizienz.',
+        },
+        {
+          icon: '✨',
+          title: 'Desinfektion',
+          text: 'Antibakterielle Behandlung gegen Schimmel, Bakterien und unangenehme Gerüche.',
+        },
+        {
+          icon: '⚙️',
+          title: 'Montage und Demontage',
+          text: 'Fachgerechte Montage und Demontage von Split- und Multi-Split-Klimaanlagen.',
         },
       ],
     },
@@ -161,9 +175,13 @@ export const siteContent: Record<Locale, SiteCopy> = {
       heading: 'Brauchen Sie heute AC-Unterstuetzung?',
       intro: 'Beschreiben Sie kurz das Problem und wir koordinieren den passenden Techniker.',
       formName: 'Vollname',
+      formNamePlaceholder: 'Max Mustermann',
       formEmail: 'E-Mail-Adresse',
+      formEmailPlaceholder: 'sie@beispiel.de',
       formPhone: 'Telefonnummer',
+      formPhonePlaceholder: '+387 63 323 321',
       formMessage: 'Nachricht',
+      formMessagePlaceholder: 'Beschreiben Sie Ihr Anliegen...',
       formSubmit: 'Anfrage senden',
       successMessage: 'Vielen Dank! Wir werden uns in Kürze bei Ihnen melden.',
       phoneLabel: 'Telefon',
@@ -193,13 +211,13 @@ export const siteContent: Record<Locale, SiteCopy> = {
     policies: {
       terms: {
         title: 'Allgemeine Geschaeftsbedingungen',
-        summary: 'Diese Bedingungen beschreiben die Nutzung der Website und Serviceinformationen von DAFT AC Service.',
+        summary: 'Diese Bedingungen beschreiben die Nutzung der Website und Serviceinformationen von DAPT AC Service.',
         points: [
           'Angaben auf dieser Website sind unverbindlich und werden vor Auftrag bestaetigt.',
           'Leistungsumfang, Termin und Preis werden vor Arbeitsbeginn individuell abgestimmt.',
           'Die Nutzung der Website darf Sicherheit und Verfuegbarkeit nicht beeintraechtigen.',
         ],
-        fullText: 'Durch die Nutzung dieser Website stimmen Sie diesen Bedingungen zu. DAFT AC Service bietet Klima- und Lueftungsdienstleistungen im Raum Zagreb an. Alle Angebote und Dienstleistungsbeschreibungen sind Informationen und erfordern eine Bestätigung vor der Buchung. Preise und Termine werden erst nach direkter Kommunikation mit unserem Team bestaetigt. Wir behalten uns das Recht vor, Anfragen abzulehnen, die außerhalb unseres Leistungsbereichs liegen. Diese Website und alle Inhalte werden IM ISTZUSTAND bereitgestellt. DAFT AC Service haftet nicht fuer indirekte oder Folgeschaeden im Zusammenhang mit der Websitenutzung.',
+        fullText: 'Durch die Nutzung dieser Website stimmen Sie diesen Bedingungen zu. DAPT AC Service bietet Klima- und Lueftungsdienstleistungen im Raum Zagreb an. Alle Angebote und Dienstleistungsbeschreibungen sind Informationen und erfordern eine Bestätigung vor der Buchung. Preise und Termine werden erst nach direkter Kommunikation mit unserem Team bestaetigt. Wir behalten uns das Recht vor, Anfragen abzulehnen, die außerhalb unseres Leistungsbereichs liegen. Diese Website und alle Inhalte werden IM ISTZUSTAND bereitgestellt. DAPT AC Service haftet nicht fuer indirekte oder Folgeschaeden im Zusammenhang mit der Websitenutzung.',
       },
       privacy: {
         title: 'Datenschutzerklaerung',
@@ -225,7 +243,7 @@ export const siteContent: Record<Locale, SiteCopy> = {
   },
   hr: {
     languageLabel: 'Jezik',
-    slogan: 'Hladnija zrak. Jasniji komfor.',
+    slogan: 'Vraćamo svježinu u vaš prostor.',
     brandTagline: 'AC usluge',
     nav: {
       home: 'Pocetna',
@@ -234,11 +252,11 @@ export const siteContent: Record<Locale, SiteCopy> = {
     },
     hero: {
       badge: 'Pouzdani AC servis za domove i poslovne prostore',
-      title: 'DAFT AC Service',
+      title: 'DAPT AC Service',
       tagline: 'Klimatizacija • Ventilacija • Održavanje',
-      slogan: 'Hladnija zrak. Jasniji komfor.',
+      slogan: 'Vraćamo svježinu u vaš prostor.',
       subtitle:
-        'Od hitnih popravaka do planiranog odrzavanja, DAFT osigurava cist zrak, ucinkovit sustav i ugodnu temperaturu tijekom cijele godine.',
+        'Od hitnih popravaka do planiranog odrzavanja, DAPT osigurava cist zrak, ucinkovit sustav i ugodnu temperaturu tijekom cijele godine.',
       ctaPrimary: 'Rezerviraj servis',
       ctaSecondary: 'Pogledaj usluge',
     },
@@ -248,19 +266,24 @@ export const siteContent: Record<Locale, SiteCopy> = {
         'Brza reakcija, jasne preporuke i kvalitetna izvedba za svaki uredjaj koji odrzavamo.',
       items: [
         {
-          icon: '⚙️',
-          title: 'Ugradnja i zamjena',
-          text: 'Pravilno dimenzionirani sustavi, cista montaza i testiranje performansi od prvog dana.',
-        },
-        {
           icon: '🔧',
-          title: 'Odrzavanje i pregled',
-          text: 'Sezonske provjere koje smanjuju potrosnju i sprjecavaju kvarove.',
+          title: 'Servis klima',
+          text: 'Cjeloviti servis klime – pregled, zamjena filtera i provjera ispravnosti sustava.',
         },
         {
-          icon: '🔍',
-          title: 'Popravak i dijagnostika',
-          text: 'Precizna detekcija problema i jasan plan popravka za brzi povrat rada.',
+          icon: '🫧',
+          title: 'Čišćenje i pranje',
+          text: 'Dubinsko čišćenje unutarnje i vanjske jedinice za bolji protok zraka i učinkovitost.',
+        },
+        {
+          icon: '✨',
+          title: 'Dezinfekcija',
+          text: 'Antibakterijska obrada koja otklanja plijesan, bakterije i neugodne mirise.',
+        },
+        {
+          icon: '⚙️',
+          title: 'Montaža i demontaža klima',
+          text: 'Stručna montaža i demontaža split i multi-split klimatizacijskih uređaja.',
         },
       ],
     },
@@ -268,9 +291,13 @@ export const siteContent: Record<Locale, SiteCopy> = {
       heading: 'Trebate AC podrsku danas?',
       intro: 'Opisite problem i brzo cemo organizirati odgovarajuceg tehnicara.',
       formName: 'Puno ime',
+      formNamePlaceholder: 'Marko Marković',
       formEmail: 'Email adresa',
+      formEmailPlaceholder: 'vi@primjer.com',
       formPhone: 'Broj telefona',
+      formPhonePlaceholder: '+387 63 323 321',
       formMessage: 'Poruka',
+      formMessagePlaceholder: 'Opišite vaš zahtjev...',
       formSubmit: 'Posalji zahtjev',
       successMessage: 'Hvala! Uskoro cemo vam se javiti.',
       phoneLabel: 'Telefon',
@@ -300,13 +327,13 @@ export const siteContent: Record<Locale, SiteCopy> = {
     policies: {
       terms: {
         title: 'Uvjeti koristenja',
-        summary: 'Ovi uvjeti objasnjavaju kako DAFT AC Service pruza informacije i uslugu.',
+        summary: 'Ovi uvjeti objasnjavaju kako DAPT AC Service pruza informacije i uslugu.',
         points: [
           'Informacije na web stranici su informativne i potvrduju se prije ugovaranja usluge.',
           'Opseg rada, termin i cijena definiraju se izravno s korisnikom prije pocetka rada.',
           'Koristenje stranice mora biti zakonito i ne smije ugrozavati sigurnost sustava.',
         ],
-        fullText: 'Korišćenjem ove web stranice slažete se sa ovim uvjetima. DAFT AC Service pruža usluge klimatizacije i ventilacije u području Zagreba. Svi navedeni detalji su informativne prirode i zahtijevaju potvrdu prije rezervacije. Cijena i rok dogovore se tek nakon izravne komunikacije s našim timom. Zadržavamo pravo da odbijemo zahtjeve koji prelaze naš opseg rada. Ova web stranica i sav sadržaj pružaju se KAKVI JESU. DAFT AC Service nije odgovoran za indirektne štete vezane uz korištenje web stranice.',
+        fullText: 'Korišćenjem ove web stranice slažete se sa ovim uvjetima. DAPT AC Service pruža usluge klimatizacije i ventilacije u području Zagreba. Svi navedeni detalji su informativne prirode i zahtijevaju potvrdu prije rezervacije. Cijena i rok dogovore se tek nakon izravne komunikacije s našim timom. Zadržavamo pravo da odbijemo zahtjeve koji prelaze naš opseg rada. Ova web stranica i sav sadržaj pružaju se KAKVI JESU. DAPT AC Service nije odgovoran za indirektne štete vezane uz korištenje web stranice.',
       },
       privacy: {
         title: 'Pravila privatnosti',

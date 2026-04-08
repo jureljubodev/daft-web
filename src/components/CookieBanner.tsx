@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import type { SiteCopy } from '../types'
 import styles from './CookieBanner.module.css'
 
-const STORAGE_KEY = 'daft-cookie-consent'
+const STORAGE_KEY = 'dapt-cookie-consent'
 
 function CookieBanner({ copy }: { copy: SiteCopy }) {
   const [visible, setVisible] = useState(false)

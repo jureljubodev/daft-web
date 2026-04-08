@@ -12,7 +12,7 @@ function Footer({ copy, onOpenPolicy }: FooterProps) {
   return (
     <footer className={styles.footer}>
       <div className={styles.content}>
-        <p>© {year} DAFT AC Service. {copy.footer.rights}</p>
+        <p>© {year} DAPT. {copy.footer.rights}</p>
         <div className={styles.links}>
           <button type="button" onClick={() => onOpenPolicy('terms')}>
             {copy.footer.policyLabels.terms}

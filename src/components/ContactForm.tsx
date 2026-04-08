@@ -63,7 +63,7 @@ function ContactForm({ copy }: ContactFormProps) {
           name="name"
           type="text"
           required
-          placeholder="John Smith"
+          placeholder={copy.contact.formNamePlaceholder}
         />
       </div>
 
@@ -74,7 +74,7 @@ function ContactForm({ copy }: ContactFormProps) {
           name="email"
           type="email"
           required
-          placeholder="you@example.com"
+          placeholder={copy.contact.formEmailPlaceholder}
         />
       </div>
 
@@ -84,7 +84,7 @@ function ContactForm({ copy }: ContactFormProps) {
           id="phone"
           name="phone"
           type="tel"
-          placeholder="+385 01 234 567"
+          placeholder={copy.contact.formPhonePlaceholder}
         />
       </div>
 
@@ -95,7 +95,7 @@ function ContactForm({ copy }: ContactFormProps) {
           name="message"
           rows={4}
           required
-          placeholder="Tell us about your cooling needs..."
+          placeholder={copy.contact.formMessagePlaceholder}
         />
       </div>
 

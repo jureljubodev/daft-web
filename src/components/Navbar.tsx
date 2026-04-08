@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
-import logo from '../assets/vite.svg'
 import type { Locale, SiteCopy } from '../types'
 import { localeLabels } from '../content/siteContent'
 import styles from './Navbar.module.css'
@@ -20,11 +19,7 @@ function Navbar({ locale, copy, onLocaleChange }: NavbarProps) {
     <header className={styles.header}>
       <nav className={styles.nav} aria-label="Main navigation">
         <Link to="/" className={styles.brand} onClick={closeMenu}>
-          <img src={logo} alt="DAFT logo" width={34} height={34} />
-          <div>
-            <strong>DAFT</strong>
-            <span>{copy.brandTagline}</span>
-          </div>
+          <strong>DAPT</strong>
         </Link>
 
         <button

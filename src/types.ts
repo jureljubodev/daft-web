@@ -40,9 +40,13 @@ export interface SiteCopy {
     heading: string
     intro: string
     formName: string
+    formNamePlaceholder: string
     formEmail: string
+    formEmailPlaceholder: string
     formPhone: string
+    formPhonePlaceholder: string
     formMessage: string
+    formMessagePlaceholder: string
     formSubmit: string
     successMessage: string
     phoneLabel: string
