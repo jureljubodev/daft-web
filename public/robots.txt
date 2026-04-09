@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.dapt-ac.com/sitemap.xml
+Sitemap: https://dapt-ac.com/sitemap.xml

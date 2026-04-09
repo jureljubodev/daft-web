@@ -20,34 +20,35 @@ function ContactForm({ copy, locale }: ContactFormProps) {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
+    const form = e.currentTarget
     setLoading(true)
     setError('')
     setSuccess(false)
 
-    const formData = new FormData(e.currentTarget)
+    const formData = new FormData(form)
+    const submitPath = form.getAttribute('action') || '/'
 
     try {
-      const response = await fetch('/', {
+      const response = await fetch(submitPath, {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({
-          'form-name': 'contact',
-          ...Object.fromEntries(formData),
-        }).toString(),
+        body: new URLSearchParams(formData as unknown as URLSearchParams).toString(),
       })
 
       if (response.ok) {
         const redirectPath = redirectPathByLocale[locale]
         setSuccess(true)
-        e.currentTarget.reset()
+        form.reset()
         window.location.assign(redirectPath)
         return
       } else {
-        setError('Failed to send message. Please try again.')
+        form.submit()
+        return
       }
     } catch (err) {
-      setError('An error occurred. Please try again later.')
       console.error(err)
+      form.submit()
+      return
     } finally {
       setLoading(false)
     }

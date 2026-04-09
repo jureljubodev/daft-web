@@ -3,6 +3,21 @@
   publish = "dist"
 
 [[redirects]]
+  from = "/thank-you"
+  to = "/thank-you.html"
+  status = 200
+
+[[redirects]]
+  from = "/thank-you-en"
+  to = "/thank-you-en.html"
+  status = 200
+
+[[redirects]]
+  from = "/thank-you-de"
+  to = "/thank-you-de.html"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
