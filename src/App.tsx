@@ -22,7 +22,7 @@ function App() {
 
       <div key={location.pathname} className={styles.routeStage}>
         <Routes>
-          <Route path="/" element={<HomePage copy={copy} />} />
+          <Route path="/" element={<HomePage copy={copy} locale={locale} />} />
           <Route path="*" element={<NotFoundPage copy={copy} />} />
         </Routes>
       </div>

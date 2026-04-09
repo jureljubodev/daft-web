@@ -1,10 +1,10 @@
 import heroScene from '../assets/achero.webp'
-import type { SiteCopy } from '../types'
+import type { Locale, SiteCopy } from '../types'
 import ContactForm from '../components/ContactForm'
 import ContactInfoCard from '../components/ContactInfoCard'
 import styles from './HomePage.module.css'
 
-function HomePage({ copy }: { copy: SiteCopy }) {
+function HomePage({ copy, locale }: { copy: SiteCopy; locale: Locale }) {
   return (
     <main>
       <section className={styles.hero} id="home">
@@ -63,7 +63,7 @@ function HomePage({ copy }: { copy: SiteCopy }) {
             />
           </div>
 
-          <ContactForm copy={copy} />
+          <ContactForm copy={copy} locale={locale} />
         </div>
       </section>
     </main>

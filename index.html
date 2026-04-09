@@ -1,13 +1,89 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0c1324" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    <meta name="msapplication-TileColor" content="#0c1324" />
+    <meta name="theme-color" content="#0c1324" />
+    <meta name="description" content="DAPT AC Service - servis klima uređaja, čišćenje, dezinfekcija, montaža i demontaža. Brza i pouzdana usluga za domove i poslovne prostore." />
+    <meta name="keywords" content="servis klima, ciscenje klime, dezinfekcija klime, montaza klime, demontaza klime, DAPT AC Service" />
+    <meta name="author" content="DAPT AC Service" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <link rel="canonical" href="https://www.dapt-ac.com/" />
+
+    <meta property="og:locale" content="hr_HR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DAPT AC Service" />
+    <meta property="og:title" content="DAPT AC Service | Servis klima, čišćenje i montaža" />
+    <meta property="og:description" content="Pouzdan servis klima uređaja: čišćenje, dezinfekcija, montaža i redovno održavanje za domove i poslovne prostore." />
+    <meta property="og:url" content="https://www.dapt-ac.com/" />
+    <meta property="og:image" content="https://www.dapt-ac.com/android-chrome-512x512.png" />
+    <meta property="og:image:alt" content="DAPT AC Service logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DAPT AC Service | Servis klima, čišćenje i montaža" />
+    <meta name="twitter:description" content="Brza i profesionalna AC usluga: servis, čišćenje, dezinfekcija, montaža i demontaža klima uređaja." />
+    <meta name="twitter:image" content="https://www.dapt-ac.com/android-chrome-512x512.png" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>daft-web</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HVACBusiness",
+        "name": "DAPT AC Service",
+        "url": "https://www.dapt-ac.com/",
+        "email": "hello@dapt-ac.com",
+        "telephone": "+38763323321",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Vidovo Polje 23",
+          "postalCode": "88360",
+          "addressLocality": "Stolac",
+          "addressCountry": "BA"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Stolac"
+          },
+          {
+            "@type": "Country",
+            "name": "Bosnia and Herzegovina"
+          }
+        ],
+        "serviceType": [
+          "Servis klima uređaja",
+          "Čišćenje i pranje klime",
+          "Dezinfekcija klima uređaja",
+          "Montaža i demontaža klime"
+        ]
+      }
+    </script>
+    <title>DAPT - Servis za klime</title>
   </head>
   <body>
     <div id="root"></div>
+
+    <form name="contact" method="POST" action="/thank-you" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" type="text" />
+    </form>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

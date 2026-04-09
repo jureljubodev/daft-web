@@ -1,12 +1,19 @@
 import { useState } from 'react'
-import type { SiteCopy } from '../types'
+import type { Locale, SiteCopy } from '../types'
 import styles from './ContactForm.module.css'
 
 interface ContactFormProps {
   copy: SiteCopy
+  locale: Locale
 }
 
-function ContactForm({ copy }: ContactFormProps) {
+const redirectPathByLocale: Record<Locale, string> = {
+  hr: '/thank-you',
+  en: '/thank-you-en',
+  de: '/thank-you-de',
+}
+
+function ContactForm({ copy, locale }: ContactFormProps) {
   const [loading, setLoading] = useState(false)
   const [success, setSuccess] = useState(false)
   const [error, setError] = useState('')
@@ -30,9 +37,11 @@ function ContactForm({ copy }: ContactFormProps) {
       })
 
       if (response.ok) {
+        const redirectPath = redirectPathByLocale[locale]
         setSuccess(true)
         e.currentTarget.reset()
-        setTimeout(() => setSuccess(false), 5000)
+        window.location.assign(redirectPath)
+        return
       } else {
         setError('Failed to send message. Please try again.')
       }
@@ -50,10 +59,13 @@ function ContactForm({ copy }: ContactFormProps) {
       onSubmit={handleSubmit}
       name="contact"
       method="POST"
+      action={redirectPathByLocale[locale]}
       data-netlify="true"
       data-netlify-honeypot="bot-field"
     >
       <input type="hidden" name="form-name" value="contact" />
+      <input type="hidden" name="locale" value={locale} />
+      <input type="hidden" name="redirect" value={redirectPathByLocale[locale]} />
       <input type="hidden" name="bot-field" />
 
       <div className={styles.field}>
